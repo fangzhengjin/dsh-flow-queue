@@ -2,4 +2,3 @@ node_modules/
 **/node_modules/
 **/dist/
 **/__pycache__/
-agent-bridge/frontend/bindings/

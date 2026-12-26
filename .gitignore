@@ -3,6 +3,7 @@
 node_modules/
 __pycache__/
 *.pyc
+*.local.json
 
 # 本地 AI 助手记忆与配置目录
 .workbuddy/

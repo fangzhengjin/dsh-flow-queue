@@ -4,8 +4,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/happySong66/dsh-plugin.git",
-    "directory": "dsh-flow-queue"
+    "url": "git+https://github.com/happySong66/dsh-plugin.git"
   },
   "homepage": "https://github.com/happySong66/dsh-plugin#readme",
   "description": "在 DeepSeek Harness 中逐项执行任务，支持依赖调度、漏标补询、无人值守多模型接管、云端预算、现场保护与已归档队列查看。",
